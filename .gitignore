@@ -1,0 +1,6 @@
+# secrets & runtime state — never commit
+.credentials
+security.json
+storage/
+*.tmp
+__pycache__/
